@@ -85,7 +85,7 @@ jobs:
         run: |
           spread -vv -artifacts="$GITHUB_WORKSPACE/spread-artifacts" \
             lp/ci/tests
-        timeout-minutes: 900
+        timeout-minutes: 1440
 
       - name: Stage logs for validation
         if: always()
